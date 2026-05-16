@@ -1,0 +1,20 @@
+# Logs and runtime data
+data/
+*.log
+healed_links.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Secrets / local config
+.env
+.env.local
+*.local.php
+
+# Build artifacts
+node_modules/
+vendor/

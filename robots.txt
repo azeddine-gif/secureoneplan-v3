@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://secureoneplan.com/sitemap-index.xml
+Sitemap: https://secureoneplan.com/legacy-sitemap.xml
+
+# Disallow internal data
+Disallow: /data/
+Disallow: /includes/
+
+# Allow all regional content
+Allow: /fr/
+Allow: /es/
+Allow: /se/
+Allow: /us/
+Allow: /nl/
+Allow: /de/
+Allow: /legal/
